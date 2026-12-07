@@ -1,1 +1,9 @@
 .env
+__pycache__/
+*.pyc
+config.json
+template.html
+build.py
+deploy.py
+deploy.bat
+INSTRUKCIYA.md
