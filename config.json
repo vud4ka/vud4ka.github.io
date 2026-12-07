@@ -1,0 +1,17 @@
+{
+  "nick": "vud4ka",
+  "bio": "Hello, vud4ka here! I create AI illustrations. I post both SFW and NSFW content. You'll find more on my Telegram!",
+  "avatar": "avatar.jpg",
+  "repo": "",
+  "socials": [
+    { "type": "telegram", "url": "https://t.me/" },
+    { "type": "x", "url": "https://x.com/" },
+    { "type": "pinterest", "url": "https://pinterest.com/" }
+  ],
+  "buttons": [
+    { "type": "telegram", "label": "Telegram", "url": "https://t.me/" },
+    { "type": "x", "label": "X", "url": "https://x.com/" },
+    { "type": "image", "label": "imgsrc.ru", "url": "https://imgsrc.ru/" },
+    { "type": "pinterest", "label": "Pinterest", "url": "https://pinterest.com/" }
+  ]
+}
